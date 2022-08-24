@@ -1,0 +1,108 @@
+**UModeltoBlender** is a Python script that can import UModel dumps into Blender.
+
+This currently is only known to work with Windows, with testing coming soon for Ubuntu/Debian.
+
+.. contents::
+
+Requirements
+============
+
+io_import_scene_unreal_psa_psk_280
+----------------------------------
+
+To use this script, you are going to need `io_import_scene_unreal_psa_psk_280 <https://github.com/Befzz/blender3d_import_psk_psa/blob/master/addons/io_import_scene_unreal_psa_psk_280.py>`_ in your ``addons`` folder, which is located at ``%appdata%\Blender Foundation\Blender\3.1\scripts\addons``
+
+Blender v3.1.0
+--------------
+
+You also going to need `Blender 3.1.0 <https://download.blender.org/release/Blender3.1/>`_ to actually use this script (kind of obvious)
+
+UModel
+------
+
+`UModel <https://www.gildor.org/en/projects/umodel#files>`_ is the main program used for dumping the file contents of Unreal Engine games.
+
+
+Settings
+========
+
+These are all the settings at the top of the main script. Use this page to learn about each setting in-depth.
+
+deleteAllObjects
+----------------
+:Version Released:  1.0.0
+:Default Value:     True
+:Possible Values:   False, True
+:Description:       If set to true, all objects in the scene will be deleted prior to the actual import process.
+
+workingDir
+----------
+:Version Released:  1.0.0
+:Default Value:     D:\\umodel\\Dump\\
+:Possible Values:   File Path (as string)
+:Description:       Path to your UModel dump. Should be set outside of the ``UmodelExport`` Folder.
+
+autoExport
+----------
+:Version Released:  1.0.0
+:Default Value:     False
+:Possible Values:   False, True
+:Description:       If true, will auto-export as an FBX (format setting coming soon) to the path set below.
+
+exportDir
+---------
+:Version Released:  1.0.0
+:Default Value:     C:\\Users\\user\\Documents\\Dump\\export\\
+:Possible Values:   File Path (as string)
+:Description:       Directory that the script uses to export. ``autoExport``  needs to be True to work
+
+scaling
+-------
+:Version Released:  1.0.0
+:Default Value:     1
+:Possible Values:   Positive Integer
+:Description:       This integer provides an exact number to scale all objects. For example, 1 scale means every objects will be X=1, Y=1, Z=1 in scale.
+
+texConvert (NEW!)
+-----------------
+:Version Released:  1.2.0
+:Default Value:     True
+:Possible Values:   False, True
+:Description:       If set to true, will convert any texture with the specified format (see texExt) and convert it to the other specified format (texExtNew).
+
+texExt (NEW!)
+------
+:Version Released:  1.2.0
+:Default Value:     tga
+:Possible Values:   String (file format)
+:Description:       Format that ``texConvert`` looks for when converting. Requires texConvert to be set to True.
+
+texExtNew (NEW!)
+---------
+:Version Released:  1.0.0
+:Default Value:     png
+:Possible Values:   String (file format)
+:Description:       Format that ``texConvert`` converts textures into. Requires texConvert to be set to True.
+
+How to use
+===============
+
+Coming Soon™️
+
+Future Plans
+============
+
+These future plans are in my reach, just need the motivation to get there:
+
+Completed Projects
+------------------
+
+ - [+] Automatic Texture Conversion
+
+Currently Being Worked On
+-------------------------
+
+Not in progress
+---------------
+
+ - [X] Putting Textures on Materials automatically.
