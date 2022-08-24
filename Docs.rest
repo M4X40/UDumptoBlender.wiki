@@ -54,7 +54,7 @@ exportDir
 :Version Released:  1.0.0
 :Default Value:     C:\\Users\\user\\Documents\\Dump\\export\\
 :Possible Values:   File Path (as string)
-:Description:       Directory that the script uses to export. ``autoExport``  needs to be True to work
+:Description:       Directory that the script uses to export. `autoExport <https://github.com/M4X40/UModeltoBlender/wiki/Docs#autoexport>`_  needs to be True to work
 
 scaling
 -------
@@ -68,21 +68,21 @@ texConvert (NEW!)
 :Version Released:  1.2.0
 :Default Value:     True
 :Possible Values:   False, True
-:Description:       If set to true, will convert any texture with the specified format (see texExt) and convert it to the other specified format (texExtNew).
+:Description:       If set to true, will convert any texture with the specified format (see `texExt <https://github.com/M4X40/UModeltoBlender/wiki/Docs#texext-new>`_) and convert it to the other specified format (`texExtNew <https://github.com/M4X40/UModeltoBlender/wiki/Docs#texextnew-new>`_).
 
 texExt (NEW!)
 ------
 :Version Released:  1.2.0
 :Default Value:     tga
 :Possible Values:   String (file format)
-:Description:       Format that ``texConvert`` looks for when converting. Requires texConvert to be set to True.
+:Description:       Format that `texConvert <https://github.com/M4X40/UModeltoBlender/wiki/Docs#texconvert-new>`_ looks for when converting. Requires texConvert to be set to True.
 
 texExtNew (NEW!)
 ---------
-:Version Released:  1.0.0
+:Version Released:  1.2.0
 :Default Value:     png
 :Possible Values:   String (file format)
-:Description:       Format that ``texConvert`` converts textures into. Requires texConvert to be set to True.
+:Description:       Format that `texConvert <https://github.com/M4X40/UModeltoBlender/wiki/Docs#texconvert-new>`_ converts textures into. Requires texConvert to be set to True.
 
 How to use
 ===============
@@ -106,3 +106,4 @@ Not in progress
 ---------------
 
  - [X] Putting Textures on Materials automatically.
+ - [X] autoExport file format setting
