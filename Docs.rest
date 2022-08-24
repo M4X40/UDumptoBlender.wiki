@@ -7,21 +7,20 @@ This currently is only known to work with Windows, with testing coming soon for 
 Requirements
 ============
 
-io_import_scene_unreal_psa_psk_280
-----------------------------------
-
-To use this script, you are going to need `io_import_scene_unreal_psa_psk_280 <https://github.com/Befzz/blender3d_import_psk_psa/blob/master/addons/io_import_scene_unreal_psa_psk_280.py>`_ in your ``addons`` folder, which is located at ``%appdata%\Blender Foundation\Blender\3.1\scripts\addons``
-
 Blender v3.1.0
 --------------
 
-You also going to need `Blender 3.1.0 <https://download.blender.org/release/Blender3.1/>`_ to actually use this script (kind of obvious)
+You also going to need `Blender 3.1.0 <https://download.blender.org/release/Blender3.1/>`_ to actually use this script (kind of obvious).
 
 UModel
 ------
 
 `UModel <https://www.gildor.org/en/projects/umodel#files>`_ is the main program used for dumping the file contents of Unreal Engine games.
 
+io_import_scene_unreal_psa_psk_280
+----------------------------------
+
+To use this script, you are going to need `io_import_scene_unreal_psa_psk_280 <https://github.com/Befzz/blender3d_import_psk_psa/blob/master/addons/io_import_scene_unreal_psa_psk_280.py>`_ in your ``addons`` folder, which is located at ``%appdata%\Blender Foundation\Blender\3.1\scripts\addons``
 
 Settings
 ========
