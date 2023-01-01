@@ -14,7 +14,7 @@ Our `Custom Blender <https://github.com/M4X40/UModeltoBlender/releases/tag/R-Ble
 
 Don't want a new blender installation or want the addons themselves? A page is **Coming Soon**:tm: detailing this exact process!
 
-UModel
+UDump
 ------
 
 `UDump <https://github.com/1987kostya1/UDump/>`_ is the main program used for dumping the file contents of Unreal Engine games.
