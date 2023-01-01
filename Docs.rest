@@ -10,7 +10,7 @@ Requirements
 Blender v3.1.0 (custom)
 -----------------------
 
-Our `Custom Blender <https://github.com/M4X40/UModeltoBlender/releases/tag/R-Blend-1.0.0>`_ bundles all of the addons you need to run the script, including `io_import_scene_unreal_psa_psk_280 <https://github.com/Befzz/blender3d_import_psk_psa/blob/master/addons/io_import_scene_unreal_psa_psk_280.py>`_ and `Pillow <https://pypi.org/project/Pillow/>`_.
+Our `Custom Blender <https://github.com/M4X40/UModeltoBlender/releases/tag/R-Blend-1.1.0>`_ bundles all of the addons you need to run the script, including `io_import_scene_unreal_psa_psk_280 <https://github.com/Befzz/blender3d_import_psk_psa/blob/master/addons/io_import_scene_unreal_psa_psk_280.py>`_, `Pillow <https://pypi.org/project/Pillow/>`_, and `cv2 <https://pypi.org/project/opencv-python/>`_.
 
 Don't want a new blender installation or want the addons themselves? A page is **Coming Soon**:tm: detailing this exact process!
 
