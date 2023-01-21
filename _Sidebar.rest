@@ -1,12 +1,6 @@
-UModeltoBlender
-%%%%%%%%%%%%%%%%
-
-Fantastic Importer for UModel dumps to Blender 3D v3.1.0.
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-:Script Version:    1.2.0
-:Python Version:    3.10.4
-:Blender Version:   3.1.0
+:Script Version:    1.6.0
+:Blender Version:   3.y.z
+:Custom UDump:      https://github.com/ZenCreates/Fnaf99GatorGames
 :Download Page:     https://github.com/M4X40/UModeltoBlender/releases/latest
-:Author:            Max S. <maxst.marie11@gmail.com>
+:Authors:           Max S. <maxst.marie11@gmail.com>, Zwei <zwei.lmao.mail@gmail.com>
 :License:           GPL https://opensource.org/licenses/gpl-license
