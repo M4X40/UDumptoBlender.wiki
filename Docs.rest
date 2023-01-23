@@ -127,3 +127,6 @@ Not in progress
 ---------------
 
  - [X] Nothing
+ - [X] Blueprint support
+ - [X] Scripted object support
+ - [X] MacOS / Linux Support
