@@ -1,4 +1,4 @@
-**UModeltoBlender** is a Python script that can import UModel dumps into Blender.
+**UDumptoBlender** is a Python script that can import UDump dumps into Blender.
 
 This currently is only known to work with Windows, with testing coming soon for Ubuntu/Debian.
 
@@ -34,7 +34,7 @@ DumpDirectory
 :Version Released:  1.0.0
 :Default Value:     D:\\umodel\\Dump\\ (variable based on version)
 :Possible Values:   File Path (as string)
-:Description:       Path to your UModel dump. Should be set outside of the ``UmodelExport`` Folder.
+:Description:       Path to your UDump dump. Should be set outside of the ``UmodelExport`` Folder.
 
 ProcessTextures
 ---------------
@@ -81,27 +81,27 @@ ConvertTextures
 :Version Released:  1.2.0
 :Default Value:     True
 :Possible Values:   False, True
-:Description:       If set to true, will convert any texture with the specified format (see `OldTextureExtension <https://github.com/M4X40/UModeltoBlender/wiki/Docs#OldTextureExtension>`_) and convert it to the other specified format (`NewTextureExtension <https://github.com/M4X40/UModeltoBlender/wiki/Docs#NewTextureExtension>`_).
+:Description:       If set to true, will convert any texture with the specified format (see `OldTextureExtension <https://github.com/M4X40/UDumptoBlender/wiki/Docs#OldTextureExtension>`_) and convert it to the other specified format (`NewTextureExtension <https://github.com/M4X40/UDumptoBlender/wiki/Docs#NewTextureExtension>`_).
 
 OldTextureExtension
 ------
 :Version Released:  1.2.0
 :Default Value:     tga
 :Possible Values:   String (file format)
-:Description:       Format that `ConvertTextures <https://github.com/M4X40/UModeltoBlender/wiki/Docs#ConvertTextures>`_ looks for when converting. Requires texConvert to be set to True.
+:Description:       Format that `ConvertTextures <https://github.com/M4X40/UDumptoBlender/wiki/Docs#ConvertTextures>`_ looks for when converting. Requires texConvert to be set to True.
 
 NewTextureExtension
 ---------
 :Version Released:  1.2.0
 :Default Value:     png
 :Possible Values:   String (file format)
-:Description:       Format that `ConvertTextures <https://github.com/M4X40/UModeltoBlender/wiki/Docs#ConvertTextures>`_ converts textures into. Requires ConvertTextures to be set to True.
+:Description:       Format that `ConvertTextures <https://github.com/M4X40/UDumptoBlender/wiki/Docs#ConvertTextures>`_ converts textures into. Requires ConvertTextures to be set to True.
 
 How to use
 ===============
 
-1.  Download all `Requirements <https://github.com/M4X40/UModeltoBlender/wiki/Docs#requirements>`_.
-2.  Download the `Latest Release <https://github.com/M4X40/UModeltoBlender/releases/latest>`_ of the script.
+1.  Download all `Requirements <https://github.com/M4X40/UDumptoBlender/wiki/Docs#requirements>`_.
+2.  Download the `Latest Release <https://github.com/M4X40/UDumptoBlender/releases/latest>`_ of the script.
 3.  Open blender, go to the scripting tab at the top, click the open button, and find and select the script.
 4.  Change any settings to your liking, and then press ``Alt-P`` on your keyboard to run the script.
 5.  Blender will freeze while running. If you would like to see the console, go to Window > Toggle System Console. This is only possible when the script is not running.
